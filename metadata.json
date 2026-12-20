@@ -1,0 +1,6 @@
+{
+  "name": "CueLine",
+  "description": "A dark-mode synced lyrics companion web app for VLC Media Player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
